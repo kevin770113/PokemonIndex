@@ -438,7 +438,8 @@
       },
       "fastMoves": [
         "BITE",
-        "WATER_GUN"
+        "WATER_GUN",
+        "WATERFALL"
       ],
       "chargedMoves": [
         "AQUA_JET",
@@ -461,7 +462,8 @@
       },
       "fastMoves": [
         "BITE",
-        "WATER_GUN"
+        "WATER_GUN",
+        "WATERFALL"
       ],
       "chargedMoves": [
         "AQUA_JET",
@@ -2250,7 +2252,8 @@
         "MOONBLAST",
         "PSYCHIC",
         "SWIFT",
-        "DRAINING_KISS"
+        "DRAINING_KISS",
+        "MYSTICAL_FIRE"
       ]
     },
     {
@@ -2279,7 +2282,8 @@
         "MOONBLAST",
         "PSYCHIC",
         "SWIFT",
-        "DRAINING_KISS"
+        "DRAINING_KISS",
+        "MYSTICAL_FIRE"
       ]
     },
     {
@@ -4534,7 +4538,9 @@
       "chargedMoves": [
         "ROCK_BLAST",
         "STONE_EDGE",
-        "THUNDERBOLT"
+        "THUNDERBOLT",
+        "EARTH_POWER",
+        "ROCK_SLIDE"
       ]
     },
     {
@@ -4557,7 +4563,9 @@
       "chargedMoves": [
         "ROCK_BLAST",
         "STONE_EDGE",
-        "THUNDERBOLT"
+        "THUNDERBOLT",
+        "EARTH_POWER",
+        "ROCK_SLIDE"
       ]
     },
     {
@@ -4631,7 +4639,9 @@
       "chargedMoves": [
         "ROCK_BLAST",
         "STONE_EDGE",
-        "WILD_CHARGE"
+        "WILD_CHARGE",
+        "BRICK_BREAK",
+        "ROCK_SLIDE"
       ]
     },
     {
@@ -4655,7 +4665,9 @@
       "chargedMoves": [
         "ROCK_BLAST",
         "STONE_EDGE",
-        "WILD_CHARGE"
+        "WILD_CHARGE",
+        "BRICK_BREAK",
+        "ROCK_SLIDE"
       ]
     },
     {
@@ -7234,7 +7246,8 @@
         "PSYCHIC",
         "THUNDER",
         "SURF",
-        "AQUA_JET"
+        "AQUA_JET",
+        "TRIPLE_AXEL"
       ]
     },
     {
@@ -7280,7 +7293,8 @@
         "PSYCHIC",
         "THUNDER",
         "SURF",
-        "AQUA_JET"
+        "AQUA_JET",
+        "TRIPLE_AXEL"
       ]
     },
     {
@@ -7325,7 +7339,8 @@
         "PSYCHIC",
         "THUNDER",
         "SURF",
-        "AQUA_JET"
+        "AQUA_JET",
+        "TRIPLE_AXEL"
       ]
     },
     {
@@ -7470,12 +7485,15 @@
       },
       "fastMoves": [
         "LOW_KICK",
-        "THUNDER_SHOCK"
+        "THUNDER_SHOCK",
+        "KARATE_CHOP"
       ],
       "chargedMoves": [
         "THUNDER",
         "THUNDER_PUNCH",
-        "THUNDERBOLT"
+        "THUNDERBOLT",
+        "WILD_CHARGE",
+        "CROSS_CHOP"
       ]
     },
     {
@@ -7493,12 +7511,15 @@
       },
       "fastMoves": [
         "LOW_KICK",
-        "THUNDER_SHOCK"
+        "THUNDER_SHOCK",
+        "KARATE_CHOP"
       ],
       "chargedMoves": [
         "THUNDER",
         "THUNDER_PUNCH",
-        "THUNDERBOLT"
+        "THUNDERBOLT",
+        "WILD_CHARGE",
+        "CROSS_CHOP"
       ]
     },
     {
@@ -8187,7 +8208,8 @@
         "ANCIENT_POWER",
         "HYDRO_PUMP",
         "ROCK_BLAST",
-        "ROCK_SLIDE"
+        "ROCK_SLIDE",
+        "SCALD"
       ]
     },
     {
@@ -8212,7 +8234,8 @@
         "ANCIENT_POWER",
         "HYDRO_PUMP",
         "ROCK_BLAST",
-        "ROCK_SLIDE"
+        "ROCK_SLIDE",
+        "SCALD"
       ]
     },
     {
@@ -10233,7 +10256,8 @@
       },
       "fastMoves": [
         "CHARGE_BEAM",
-        "TACKLE"
+        "TACKLE",
+        "THUNDER_SHOCK"
       ],
       "chargedMoves": [
         "DISCHARGE",
@@ -10257,7 +10281,8 @@
       },
       "fastMoves": [
         "CHARGE_BEAM",
-        "TACKLE"
+        "TACKLE",
+        "THUNDER_SHOCK"
       ],
       "chargedMoves": [
         "DISCHARGE",
@@ -10461,7 +10486,8 @@
       },
       "fastMoves": [
         "COUNTER",
-        "ROCK_THROW"
+        "ROCK_THROW",
+        "LOW_KICK"
       ],
       "chargedMoves": [
         "EARTHQUAKE",
@@ -10487,7 +10513,8 @@
       },
       "fastMoves": [
         "COUNTER",
-        "ROCK_THROW"
+        "ROCK_THROW",
+        "LOW_KICK"
       ],
       "chargedMoves": [
         "EARTHQUAKE",
@@ -15745,7 +15772,8 @@
         "DYNAMIC_PUNCH",
         "HEAVY_SLAM",
         "SUPER_POWER",
-        "UPPER_HAND"
+        "UPPER_HAND",
+        "CHILLING_WATER"
       ]
     },
     {
@@ -15771,7 +15799,8 @@
         "DYNAMIC_PUNCH",
         "HEAVY_SLAM",
         "SUPER_POWER",
-        "UPPER_HAND"
+        "UPPER_HAND",
+        "CHILLING_WATER"
       ]
     },
     {
@@ -18027,7 +18056,8 @@
         "CROSS_POISON",
         "ROCK_BLAST",
         "WATER_PULSE",
-        "LIQUIDATION"
+        "LIQUIDATION",
+        "ROCK_SLIDE"
       ]
     },
     {
@@ -18051,7 +18081,8 @@
         "CROSS_POISON",
         "ROCK_BLAST",
         "WATER_PULSE",
-        "LIQUIDATION"
+        "LIQUIDATION",
+        "ROCK_SLIDE"
       ]
     },
     {
@@ -19364,7 +19395,8 @@
         "FOCUS_BLAST",
         "STONE_EDGE",
         "ZAP_CANNON",
-        "EARTHQUAKE"
+        "EARTHQUAKE",
+        "METEOR_BEAM"
       ]
     },
     {
@@ -19389,7 +19421,8 @@
         "FOCUS_BLAST",
         "STONE_EDGE",
         "ZAP_CANNON",
-        "EARTHQUAKE"
+        "EARTHQUAKE",
+        "METEOR_BEAM"
       ]
     },
     {
@@ -19414,7 +19447,8 @@
         "BLIZZARD",
         "EARTHQUAKE",
         "FOCUS_BLAST",
-        "THUNDER"
+        "THUNDER",
+        "ICE_BEAM"
       ]
     },
     {
@@ -19439,7 +19473,8 @@
         "BLIZZARD",
         "EARTHQUAKE",
         "FOCUS_BLAST",
-        "THUNDER"
+        "THUNDER",
+        "ICE_BEAM"
       ]
     },
     {
@@ -20515,7 +20550,8 @@
         "BRAVE_BIRD",
         "CLOSE_COMBAT",
         "HEAT_WAVE",
-        "FLY"
+        "FLY",
+        "BLAZE_KICK"
       ]
     },
     {
@@ -20541,7 +20577,8 @@
         "BRAVE_BIRD",
         "CLOSE_COMBAT",
         "HEAT_WAVE",
-        "FLY"
+        "FLY",
+        "BLAZE_KICK"
       ]
     },
     {
@@ -20567,7 +20604,8 @@
         "BRAVE_BIRD",
         "CLOSE_COMBAT",
         "HEAT_WAVE",
-        "FLY"
+        "FLY",
+        "BLAZE_KICK"
       ]
     },
     {
@@ -23005,7 +23043,8 @@
         "ENERGY_BALL",
         "OUTRAGE",
         "WEATHER_BALL_ICE",
-        "ICY_WIND"
+        "ICY_WIND",
+        "CHILLING_WATER"
       ]
     },
     {
@@ -23031,7 +23070,8 @@
         "ENERGY_BALL",
         "OUTRAGE",
         "WEATHER_BALL_ICE",
-        "ICY_WIND"
+        "ICY_WIND",
+        "CHILLING_WATER"
       ]
     },
     {
@@ -23057,7 +23097,8 @@
         "ENERGY_BALL",
         "OUTRAGE",
         "WEATHER_BALL_ICE",
-        "ICY_WIND"
+        "ICY_WIND",
+        "CHILLING_WATER"
       ]
     },
     {
@@ -27937,13 +27978,15 @@
       },
       "fastMoves": [
         "WATER_GUN",
-        "ROCK_THROW"
+        "ROCK_THROW",
+        "LOW_KICK"
       ],
       "chargedMoves": [
         "SURF",
         "ANCIENT_POWER",
         "BODY_SLAM",
-        "LIQUIDATION"
+        "LIQUIDATION",
+        "ROCK_SLIDE"
       ]
     },
     {
@@ -27961,13 +28004,15 @@
       },
       "fastMoves": [
         "WATER_GUN",
-        "ROCK_THROW"
+        "ROCK_THROW",
+        "LOW_KICK"
       ],
       "chargedMoves": [
         "SURF",
         "ANCIENT_POWER",
         "BODY_SLAM",
-        "LIQUIDATION"
+        "LIQUIDATION",
+        "ROCK_SLIDE"
       ]
     },
     {
@@ -29485,12 +29530,15 @@
       },
       "fastMoves": [
         "ACID",
-        "SPARK"
+        "SPARK",
+        "VOLT_SWITCH"
       ],
       "chargedMoves": [
         "CRUNCH",
         "THUNDERBOLT",
-        "DISCHARGE"
+        "DISCHARGE",
+        "LUNGE",
+        "AQUA_TAIL"
       ]
     },
     {
@@ -29516,7 +29564,9 @@
         "THUNDERBOLT",
         "ACID_SPRAY",
         "DRAGON_CLAW",
-        "LIQUIDATION"
+        "LIQUIDATION",
+        "LUNGE",
+        "PSYCHIC_FANGS"
       ]
     },
     {
@@ -29926,7 +29976,8 @@
         "ICE_PUNCH",
         "SURF",
         "PLAY_ROUGH",
-        "LIQUIDATION"
+        "LIQUIDATION",
+        "BRICK_BREAK"
       ]
     },
     {
@@ -32242,7 +32293,8 @@
       "chargedMoves": [
         "FLAME_CHARGE",
         "FLAMETHROWER",
-        "CRUNCH"
+        "CRUNCH",
+        "SWIFT"
       ]
     },
     {
@@ -32268,7 +32320,8 @@
         "FLAME_CHARGE",
         "SOLAR_BEAM",
         "DARK_PULSE",
-        "OVERHEAT"
+        "OVERHEAT",
+        "SWIFT"
       ]
     },
     {
@@ -33158,7 +33211,8 @@
         "STOMP",
         "ANCIENT_POWER",
         "DRAGON_CLAW",
-        "ROCK_TOMB"
+        "ROCK_TOMB",
+        "PSYCHIC_FANGS"
       ]
     },
     {
@@ -33182,7 +33236,8 @@
         "STOMP",
         "ANCIENT_POWER",
         "DRAGON_CLAW",
-        "ROCK_TOMB"
+        "ROCK_TOMB",
+        "PSYCHIC_FANGS"
       ]
     },
     {
@@ -33920,7 +33975,8 @@
         "EARTHQUAKE",
         "BODY_SLAM",
         "MIRROR_COAT",
-        "ICY_WIND"
+        "ICY_WIND",
+        "CHILLING_WATER"
       ]
     },
     {
@@ -36080,7 +36136,8 @@
         "SAND_TOMB",
         "SHADOW_BALL",
         "EARTH_POWER",
-        "SCORCHING_SANDS"
+        "SCORCHING_SANDS",
+        "CHILLING_WATER"
       ]
     },
     {
@@ -36105,7 +36162,8 @@
         "SAND_TOMB",
         "SHADOW_BALL",
         "EARTH_POWER",
-        "SCORCHING_SANDS"
+        "SCORCHING_SANDS",
+        "CHILLING_WATER"
       ]
     },
     {
@@ -36122,7 +36180,8 @@
         "hp": 146
       },
       "fastMoves": [
-        "COUNTER"
+        "COUNTER",
+        "SOAK"
       ],
       "chargedMoves": [
         "MIRROR_COAT"
@@ -36812,7 +36871,8 @@
         "OUTRAGE",
         "DRAGON_PULSE",
         "FLY",
-        "SWIFT"
+        "SWIFT",
+        "HEAT_WAVE"
       ]
     },
     {
@@ -38293,11 +38353,14 @@
       },
       "fastMoves": [
         "SPARK",
-        "BITE"
+        "BITE",
+        "VOLT_SWITCH"
       ],
       "chargedMoves": [
         "CRUNCH",
-        "THUNDER"
+        "THUNDER",
+        "DIG",
+        "PSYCHIC_FANGS"
       ]
     },
     {
@@ -41155,7 +41218,8 @@
       "chargedMoves": [
         "ROCK_BLAST",
         "ROCK_TOMB",
-        "ANCIENT_POWER"
+        "ANCIENT_POWER",
+        "DYNAMIC_PUNCH"
       ]
     },
     {
@@ -42124,7 +42188,8 @@
       "chargedMoves": [
         "AERIAL_ACE",
         "BRAVE_BIRD",
-        "UPPER_HAND"
+        "UPPER_HAND",
+        "TRIPLE_AXEL"
       ]
     },
     {
@@ -43610,7 +43675,7 @@
       "moveId": "BLEAKWIND_STORM",
       "name": "Bleakwind Storm",
       "type": "flying",
-      "power": 60,
+      "power": 70,
       "energy": 45,
       "cooldown": 500
     },
@@ -43698,7 +43763,7 @@
       "moveId": "BRUTAL_SWING",
       "name": "Brutal Swing",
       "type": "dark",
-      "power": 55,
+      "power": 60,
       "energy": 35,
       "cooldown": 500
     },
@@ -43782,6 +43847,14 @@
       "energy": 45,
       "cooldown": 500
     },
+    "CHILLING_WATER_PLUS": {
+      "moveId": "CHILLING_WATER_PLUS",
+      "name": "Chilling Water+",
+      "type": "water",
+      "power": 45,
+      "energy": 40,
+      "cooldown": 500
+    },
     "CLANGING_SCALES": {
       "moveId": "CLANGING_SCALES",
       "name": "Clanging Scales",
@@ -43826,7 +43899,7 @@
       "moveId": "CROSS_CHOP",
       "name": "Cross Chop",
       "type": "fighting",
-      "power": 55,
+      "power": 60,
       "energy": 35,
       "cooldown": 500
     },
@@ -43899,7 +43972,7 @@
       "name": "Dig",
       "type": "ground",
       "power": 70,
-      "energy": 50,
+      "energy": 45,
       "cooldown": 500
     },
     "DISARMING_VOICE": {
@@ -44458,7 +44531,7 @@
       "moveId": "HEAT_WAVE",
       "name": "Heat Wave",
       "type": "fire",
-      "power": 75,
+      "power": 85,
       "energy": 45,
       "cooldown": 500
     },
@@ -45034,8 +45107,8 @@
       "moveId": "MUD_BOMB",
       "name": "Mud Bomb",
       "type": "ground",
-      "power": 65,
-      "energy": 45,
+      "power": 75,
+      "energy": 50,
       "cooldown": 500
     },
     "MUD_SHOT": {
@@ -45371,7 +45444,7 @@
       "name": "Psystrike",
       "type": "psychic",
       "power": 90,
-      "energy": 45,
+      "energy": 50,
       "cooldown": 500
     },
     "PSYWAVE": {
@@ -45458,8 +45531,8 @@
       "moveId": "ROCK_SLIDE",
       "name": "Rock Slide",
       "type": "rock",
-      "power": 75,
-      "energy": 45,
+      "power": 70,
+      "energy": 40,
       "cooldown": 500
     },
     "ROCK_SMASH": {
@@ -45522,7 +45595,7 @@
       "moveId": "SANDSEAR_STORM",
       "name": "Sandsear Storm",
       "type": "ground",
-      "power": 60,
+      "power": 70,
       "energy": 45,
       "cooldown": 500
     },
@@ -45890,8 +45963,8 @@
       "moveId": "SYNCHRONOISE",
       "name": "Synchronoise",
       "type": "psychic",
-      "power": 80,
-      "energy": 50,
+      "power": 65,
+      "energy": 35,
       "cooldown": 500
     },
     "TACKLE": {
@@ -46027,7 +46100,7 @@
       "name": "Triple Axel",
       "type": "ice",
       "power": 60,
-      "energy": 45,
+      "energy": 40,
       "cooldown": 500
     },
     "TRI_ATTACK": {
@@ -46186,7 +46259,7 @@
       "moveId": "WILDBOLT_STORM",
       "name": "Wildbolt Storm",
       "type": "electric",
-      "power": 60,
+      "power": 70,
       "energy": 45,
       "cooldown": 500
     },
