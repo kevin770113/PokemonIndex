@@ -16624,6 +16624,32 @@
       ]
     },
     {
+      "speciesId": "swalotm",
+      "speciesName": "Swalot",
+      "dex": 317,
+      "types": [
+        "poison",
+        "none"
+      ],
+      "baseStats": {
+        "atk": 140,
+        "def": 159,
+        "hp": 225
+      },
+      "fastMoves": [
+        "INFESTATION",
+        "ROCK_SMASH",
+        "MUD_SHOT"
+      ],
+      "chargedMoves": [
+        "GUNK_SHOT",
+        "ICE_BEAM",
+        "SLUDGE_BOMB",
+        "ACID_SPRAY",
+        "SLUDGE"
+      ]
+    },
+    {
       "speciesId": "carvanha",
       "speciesName": "Carvanha",
       "dex": 318,
