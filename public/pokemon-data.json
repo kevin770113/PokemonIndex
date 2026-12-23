@@ -23999,6 +23999,30 @@
       ]
     },
     {
+      "speciesId": "froslass_mega",
+      "speciesName": "Froslass (Mega)",
+      "dex": 478,
+      "types": [
+        "ice",
+        "ghost"
+      ],
+      "baseStats": {
+        "atk": 289,
+        "def": 194,
+        "hp": 172
+      },
+      "fastMoves": [
+        "HEX",
+        "POWDER_SNOW"
+      ],
+      "chargedMoves": [
+        "AVALANCHE",
+        "CRUNCH",
+        "SHADOW_BALL",
+        "TRIPLE_AXEL"
+      ]
+    },
+    {
       "speciesId": "rotom",
       "speciesName": "Rotom",
       "dex": 479,
@@ -36250,15 +36274,32 @@
         "hp": 216
       },
       "fastMoves": [
-        "TACKLE",
         "TAKE_DOWN",
-        "BITE"
+        "BITE",
+        "AIR_SLASH",
+        "SNARL",
+        "ICE_FANG",
+        "THUNDER_FANG",
+        "FIRE_FANG",
+        "METAL_SOUND",
+        "SHADOW_CLAW"
       ],
       "chargedMoves": [
         "TRI_ATTACK",
         "IRON_HEAD",
         "AERIAL_ACE",
-        "X_SCISSOR"
+        "X_SCISSOR",
+        "FLAMETHROWER",
+        "SURF",
+        "ICE_BEAM",
+        "THUNDERBOLT",
+        "PSYCHIC_FANGS",
+        "POISON_FANG",
+        "ROCK_SLIDE",
+        "DRAGON_CLAW",
+        "SHADOW_BALL",
+        "CRUNCH",
+        "MULTI_ATTACK"
       ]
     },
     {
@@ -36275,15 +36316,32 @@
         "hp": 216
       },
       "fastMoves": [
-        "TACKLE",
         "TAKE_DOWN",
-        "BITE"
+        "BITE",
+        "AIR_SLASH",
+        "SNARL",
+        "ICE_FANG",
+        "THUNDER_FANG",
+        "FIRE_FANG",
+        "METAL_SOUND",
+        "SHADOW_CLAW"
       ],
       "chargedMoves": [
         "TRI_ATTACK",
         "IRON_HEAD",
         "AERIAL_ACE",
-        "X_SCISSOR"
+        "X_SCISSOR",
+        "FLAMETHROWER",
+        "SURF",
+        "ICE_BEAM",
+        "THUNDERBOLT",
+        "PSYCHIC_FANGS",
+        "POISON_FANG",
+        "ROCK_SLIDE",
+        "DRAGON_CLAW",
+        "SHADOW_BALL",
+        "CRUNCH",
+        "MULTI_ATTACK"
       ]
     },
     {
@@ -36300,15 +36358,32 @@
         "hp": 216
       },
       "fastMoves": [
-        "TACKLE",
         "TAKE_DOWN",
-        "BITE"
+        "BITE",
+        "AIR_SLASH",
+        "SNARL",
+        "ICE_FANG",
+        "THUNDER_FANG",
+        "FIRE_FANG",
+        "METAL_SOUND",
+        "SHADOW_CLAW"
       ],
       "chargedMoves": [
         "TRI_ATTACK",
         "IRON_HEAD",
         "AERIAL_ACE",
-        "X_SCISSOR"
+        "X_SCISSOR",
+        "FLAMETHROWER",
+        "SURF",
+        "ICE_BEAM",
+        "THUNDERBOLT",
+        "PSYCHIC_FANGS",
+        "POISON_FANG",
+        "ROCK_SLIDE",
+        "DRAGON_CLAW",
+        "SHADOW_BALL",
+        "CRUNCH",
+        "MULTI_ATTACK"
       ]
     },
     {
@@ -36325,15 +36400,32 @@
         "hp": 216
       },
       "fastMoves": [
-        "TACKLE",
         "TAKE_DOWN",
-        "BITE"
+        "BITE",
+        "AIR_SLASH",
+        "SNARL",
+        "ICE_FANG",
+        "THUNDER_FANG",
+        "FIRE_FANG",
+        "METAL_SOUND",
+        "SHADOW_CLAW"
       ],
       "chargedMoves": [
         "TRI_ATTACK",
         "IRON_HEAD",
         "AERIAL_ACE",
-        "X_SCISSOR"
+        "X_SCISSOR",
+        "FLAMETHROWER",
+        "SURF",
+        "ICE_BEAM",
+        "THUNDERBOLT",
+        "PSYCHIC_FANGS",
+        "POISON_FANG",
+        "ROCK_SLIDE",
+        "DRAGON_CLAW",
+        "SHADOW_BALL",
+        "CRUNCH",
+        "MULTI_ATTACK"
       ]
     },
     {
@@ -36350,15 +36442,32 @@
         "hp": 216
       },
       "fastMoves": [
-        "TACKLE",
         "TAKE_DOWN",
-        "BITE"
+        "BITE",
+        "AIR_SLASH",
+        "SNARL",
+        "ICE_FANG",
+        "THUNDER_FANG",
+        "FIRE_FANG",
+        "METAL_SOUND",
+        "SHADOW_CLAW"
       ],
       "chargedMoves": [
         "TRI_ATTACK",
         "IRON_HEAD",
         "AERIAL_ACE",
-        "X_SCISSOR"
+        "X_SCISSOR",
+        "FLAMETHROWER",
+        "SURF",
+        "ICE_BEAM",
+        "THUNDERBOLT",
+        "PSYCHIC_FANGS",
+        "POISON_FANG",
+        "ROCK_SLIDE",
+        "DRAGON_CLAW",
+        "SHADOW_BALL",
+        "CRUNCH",
+        "MULTI_ATTACK"
       ]
     },
     {
@@ -36375,15 +36484,32 @@
         "hp": 216
       },
       "fastMoves": [
-        "TACKLE",
         "TAKE_DOWN",
-        "BITE"
+        "BITE",
+        "AIR_SLASH",
+        "SNARL",
+        "ICE_FANG",
+        "THUNDER_FANG",
+        "FIRE_FANG",
+        "METAL_SOUND",
+        "SHADOW_CLAW"
       ],
       "chargedMoves": [
         "TRI_ATTACK",
         "IRON_HEAD",
         "AERIAL_ACE",
-        "X_SCISSOR"
+        "X_SCISSOR",
+        "FLAMETHROWER",
+        "SURF",
+        "ICE_BEAM",
+        "THUNDERBOLT",
+        "PSYCHIC_FANGS",
+        "POISON_FANG",
+        "ROCK_SLIDE",
+        "DRAGON_CLAW",
+        "SHADOW_BALL",
+        "CRUNCH",
+        "MULTI_ATTACK"
       ]
     },
     {
@@ -36400,15 +36526,32 @@
         "hp": 216
       },
       "fastMoves": [
-        "TACKLE",
         "TAKE_DOWN",
-        "BITE"
+        "BITE",
+        "AIR_SLASH",
+        "SNARL",
+        "ICE_FANG",
+        "THUNDER_FANG",
+        "FIRE_FANG",
+        "METAL_SOUND",
+        "SHADOW_CLAW"
       ],
       "chargedMoves": [
         "TRI_ATTACK",
         "IRON_HEAD",
         "AERIAL_ACE",
-        "X_SCISSOR"
+        "X_SCISSOR",
+        "FLAMETHROWER",
+        "SURF",
+        "ICE_BEAM",
+        "THUNDERBOLT",
+        "PSYCHIC_FANGS",
+        "POISON_FANG",
+        "ROCK_SLIDE",
+        "DRAGON_CLAW",
+        "SHADOW_BALL",
+        "CRUNCH",
+        "MULTI_ATTACK"
       ]
     },
     {
@@ -36425,15 +36568,32 @@
         "hp": 216
       },
       "fastMoves": [
-        "TACKLE",
         "TAKE_DOWN",
-        "BITE"
+        "BITE",
+        "AIR_SLASH",
+        "SNARL",
+        "ICE_FANG",
+        "THUNDER_FANG",
+        "FIRE_FANG",
+        "METAL_SOUND",
+        "SHADOW_CLAW"
       ],
       "chargedMoves": [
         "TRI_ATTACK",
         "IRON_HEAD",
         "AERIAL_ACE",
-        "X_SCISSOR"
+        "X_SCISSOR",
+        "FLAMETHROWER",
+        "SURF",
+        "ICE_BEAM",
+        "THUNDERBOLT",
+        "PSYCHIC_FANGS",
+        "POISON_FANG",
+        "ROCK_SLIDE",
+        "DRAGON_CLAW",
+        "SHADOW_BALL",
+        "CRUNCH",
+        "MULTI_ATTACK"
       ]
     },
     {
@@ -36450,15 +36610,32 @@
         "hp": 216
       },
       "fastMoves": [
-        "TACKLE",
         "TAKE_DOWN",
-        "BITE"
+        "BITE",
+        "AIR_SLASH",
+        "SNARL",
+        "ICE_FANG",
+        "THUNDER_FANG",
+        "FIRE_FANG",
+        "METAL_SOUND",
+        "SHADOW_CLAW"
       ],
       "chargedMoves": [
         "TRI_ATTACK",
         "IRON_HEAD",
         "AERIAL_ACE",
-        "X_SCISSOR"
+        "X_SCISSOR",
+        "FLAMETHROWER",
+        "SURF",
+        "ICE_BEAM",
+        "THUNDERBOLT",
+        "PSYCHIC_FANGS",
+        "POISON_FANG",
+        "ROCK_SLIDE",
+        "DRAGON_CLAW",
+        "SHADOW_BALL",
+        "CRUNCH",
+        "MULTI_ATTACK"
       ]
     },
     {
@@ -36475,15 +36652,32 @@
         "hp": 216
       },
       "fastMoves": [
-        "TACKLE",
         "TAKE_DOWN",
-        "BITE"
+        "BITE",
+        "AIR_SLASH",
+        "SNARL",
+        "ICE_FANG",
+        "THUNDER_FANG",
+        "FIRE_FANG",
+        "METAL_SOUND",
+        "SHADOW_CLAW"
       ],
       "chargedMoves": [
         "TRI_ATTACK",
         "IRON_HEAD",
         "AERIAL_ACE",
-        "X_SCISSOR"
+        "X_SCISSOR",
+        "FLAMETHROWER",
+        "SURF",
+        "ICE_BEAM",
+        "THUNDERBOLT",
+        "PSYCHIC_FANGS",
+        "POISON_FANG",
+        "ROCK_SLIDE",
+        "DRAGON_CLAW",
+        "SHADOW_BALL",
+        "CRUNCH",
+        "MULTI_ATTACK"
       ]
     },
     {
@@ -36500,15 +36694,32 @@
         "hp": 216
       },
       "fastMoves": [
-        "TACKLE",
         "TAKE_DOWN",
-        "BITE"
+        "BITE",
+        "AIR_SLASH",
+        "SNARL",
+        "ICE_FANG",
+        "THUNDER_FANG",
+        "FIRE_FANG",
+        "METAL_SOUND",
+        "SHADOW_CLAW"
       ],
       "chargedMoves": [
         "TRI_ATTACK",
         "IRON_HEAD",
         "AERIAL_ACE",
-        "X_SCISSOR"
+        "X_SCISSOR",
+        "FLAMETHROWER",
+        "SURF",
+        "ICE_BEAM",
+        "THUNDERBOLT",
+        "PSYCHIC_FANGS",
+        "POISON_FANG",
+        "ROCK_SLIDE",
+        "DRAGON_CLAW",
+        "SHADOW_BALL",
+        "CRUNCH",
+        "MULTI_ATTACK"
       ]
     },
     {
@@ -36525,15 +36736,32 @@
         "hp": 216
       },
       "fastMoves": [
-        "TACKLE",
         "TAKE_DOWN",
-        "BITE"
+        "BITE",
+        "AIR_SLASH",
+        "SNARL",
+        "ICE_FANG",
+        "THUNDER_FANG",
+        "FIRE_FANG",
+        "METAL_SOUND",
+        "SHADOW_CLAW"
       ],
       "chargedMoves": [
         "TRI_ATTACK",
         "IRON_HEAD",
         "AERIAL_ACE",
-        "X_SCISSOR"
+        "X_SCISSOR",
+        "FLAMETHROWER",
+        "SURF",
+        "ICE_BEAM",
+        "THUNDERBOLT",
+        "PSYCHIC_FANGS",
+        "POISON_FANG",
+        "ROCK_SLIDE",
+        "DRAGON_CLAW",
+        "SHADOW_BALL",
+        "CRUNCH",
+        "MULTI_ATTACK"
       ]
     },
     {
@@ -36550,15 +36778,32 @@
         "hp": 216
       },
       "fastMoves": [
-        "TACKLE",
         "TAKE_DOWN",
-        "BITE"
+        "BITE",
+        "AIR_SLASH",
+        "SNARL",
+        "ICE_FANG",
+        "THUNDER_FANG",
+        "FIRE_FANG",
+        "METAL_SOUND",
+        "SHADOW_CLAW"
       ],
       "chargedMoves": [
         "TRI_ATTACK",
         "IRON_HEAD",
         "AERIAL_ACE",
-        "X_SCISSOR"
+        "X_SCISSOR",
+        "FLAMETHROWER",
+        "SURF",
+        "ICE_BEAM",
+        "THUNDERBOLT",
+        "PSYCHIC_FANGS",
+        "POISON_FANG",
+        "ROCK_SLIDE",
+        "DRAGON_CLAW",
+        "SHADOW_BALL",
+        "CRUNCH",
+        "MULTI_ATTACK"
       ]
     },
     {
@@ -36575,15 +36820,32 @@
         "hp": 216
       },
       "fastMoves": [
-        "TACKLE",
         "TAKE_DOWN",
-        "BITE"
+        "BITE",
+        "AIR_SLASH",
+        "SNARL",
+        "ICE_FANG",
+        "THUNDER_FANG",
+        "FIRE_FANG",
+        "METAL_SOUND",
+        "SHADOW_CLAW"
       ],
       "chargedMoves": [
         "TRI_ATTACK",
         "IRON_HEAD",
         "AERIAL_ACE",
-        "X_SCISSOR"
+        "X_SCISSOR",
+        "FLAMETHROWER",
+        "SURF",
+        "ICE_BEAM",
+        "THUNDERBOLT",
+        "PSYCHIC_FANGS",
+        "POISON_FANG",
+        "ROCK_SLIDE",
+        "DRAGON_CLAW",
+        "SHADOW_BALL",
+        "CRUNCH",
+        "MULTI_ATTACK"
       ]
     },
     {
@@ -36600,15 +36862,32 @@
         "hp": 216
       },
       "fastMoves": [
-        "TACKLE",
         "TAKE_DOWN",
-        "BITE"
+        "BITE",
+        "AIR_SLASH",
+        "SNARL",
+        "ICE_FANG",
+        "THUNDER_FANG",
+        "FIRE_FANG",
+        "METAL_SOUND",
+        "SHADOW_CLAW"
       ],
       "chargedMoves": [
         "TRI_ATTACK",
         "IRON_HEAD",
         "AERIAL_ACE",
-        "X_SCISSOR"
+        "X_SCISSOR",
+        "FLAMETHROWER",
+        "SURF",
+        "ICE_BEAM",
+        "THUNDERBOLT",
+        "PSYCHIC_FANGS",
+        "POISON_FANG",
+        "ROCK_SLIDE",
+        "DRAGON_CLAW",
+        "SHADOW_BALL",
+        "CRUNCH",
+        "MULTI_ATTACK"
       ]
     },
     {
@@ -36625,15 +36904,32 @@
         "hp": 216
       },
       "fastMoves": [
-        "TACKLE",
         "TAKE_DOWN",
-        "BITE"
+        "BITE",
+        "AIR_SLASH",
+        "SNARL",
+        "ICE_FANG",
+        "THUNDER_FANG",
+        "FIRE_FANG",
+        "METAL_SOUND",
+        "SHADOW_CLAW"
       ],
       "chargedMoves": [
         "TRI_ATTACK",
         "IRON_HEAD",
         "AERIAL_ACE",
-        "X_SCISSOR"
+        "X_SCISSOR",
+        "FLAMETHROWER",
+        "SURF",
+        "ICE_BEAM",
+        "THUNDERBOLT",
+        "PSYCHIC_FANGS",
+        "POISON_FANG",
+        "ROCK_SLIDE",
+        "DRAGON_CLAW",
+        "SHADOW_BALL",
+        "CRUNCH",
+        "MULTI_ATTACK"
       ]
     },
     {
@@ -36650,15 +36946,32 @@
         "hp": 216
       },
       "fastMoves": [
-        "TACKLE",
         "TAKE_DOWN",
-        "BITE"
+        "BITE",
+        "AIR_SLASH",
+        "SNARL",
+        "ICE_FANG",
+        "THUNDER_FANG",
+        "FIRE_FANG",
+        "METAL_SOUND",
+        "SHADOW_CLAW"
       ],
       "chargedMoves": [
         "TRI_ATTACK",
         "IRON_HEAD",
         "AERIAL_ACE",
-        "X_SCISSOR"
+        "X_SCISSOR",
+        "FLAMETHROWER",
+        "SURF",
+        "ICE_BEAM",
+        "THUNDERBOLT",
+        "PSYCHIC_FANGS",
+        "POISON_FANG",
+        "ROCK_SLIDE",
+        "DRAGON_CLAW",
+        "SHADOW_BALL",
+        "CRUNCH",
+        "MULTI_ATTACK"
       ]
     },
     {
@@ -36675,15 +36988,32 @@
         "hp": 216
       },
       "fastMoves": [
-        "TACKLE",
         "TAKE_DOWN",
-        "BITE"
+        "BITE",
+        "AIR_SLASH",
+        "SNARL",
+        "ICE_FANG",
+        "THUNDER_FANG",
+        "FIRE_FANG",
+        "METAL_SOUND",
+        "SHADOW_CLAW"
       ],
       "chargedMoves": [
         "TRI_ATTACK",
         "IRON_HEAD",
         "AERIAL_ACE",
-        "X_SCISSOR"
+        "X_SCISSOR",
+        "FLAMETHROWER",
+        "SURF",
+        "ICE_BEAM",
+        "THUNDERBOLT",
+        "PSYCHIC_FANGS",
+        "POISON_FANG",
+        "ROCK_SLIDE",
+        "DRAGON_CLAW",
+        "SHADOW_BALL",
+        "CRUNCH",
+        "MULTI_ATTACK"
       ]
     },
     {
@@ -43601,6 +43931,14 @@
       "energy": 35,
       "cooldown": 500
     },
+    "ARMOR_CANNON": {
+      "moveId": "ARMOR_CANNON",
+      "name": "Armor Cannon",
+      "type": "fire",
+      "power": 90,
+      "energy": 40,
+      "cooldown": 500
+    },
     "ASTONISH": {
       "moveId": "ASTONISH",
       "name": "Astonish",
@@ -43679,6 +44017,14 @@
       "type": "dark",
       "power": 2,
       "energy": 0,
+      "cooldown": 500
+    },
+    "BITTER_BLADE": {
+      "moveId": "BITTER_BLADE",
+      "name": "Bitter Blade",
+      "type": "fire",
+      "power": 60,
+      "energy": 40,
       "cooldown": 500
     },
     "BLAST_BURN": {
@@ -44015,6 +44361,14 @@
       "type": "electric",
       "power": 55,
       "energy": 40,
+      "cooldown": 500
+    },
+    "DISCHARGE_PLUS": {
+      "moveId": "DISCHARGE_PLUS",
+      "name": "Discharge+",
+      "type": "electric",
+      "power": 50,
+      "energy": 35,
       "cooldown": 500
     },
     "DIVE": {
@@ -44793,6 +45147,14 @@
       "energy": 55,
       "cooldown": 500
     },
+    "ICE_BEAM_PLUS": {
+      "moveId": "ICE_BEAM_PLUS",
+      "name": "Ice Beam+",
+      "type": "ice",
+      "power": 80,
+      "energy": 50,
+      "cooldown": 500
+    },
     "ICE_BURN": {
       "moveId": "ICE_BURN",
       "name": "Ice Burn",
@@ -45152,6 +45514,14 @@
       "power": 11,
       "energy": 0,
       "cooldown": 1500
+    },
+    "MULTI_ATTACK": {
+      "moveId": "MULTI_ATTACK",
+      "name": "Multi-Attack",
+      "type": "normal",
+      "power": 75,
+      "energy": 40,
+      "cooldown": 500
     },
     "MYSTICAL_FIRE": {
       "moveId": "MYSTICAL_FIRE",
